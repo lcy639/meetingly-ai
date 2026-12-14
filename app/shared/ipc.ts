@@ -98,6 +98,11 @@ export interface InvokeMap {
   /** True once after the tray asked for the own-key form (the panel takes it when it loads). */
   "ownkey:pending": () => boolean
 
+  /** Rust app only: audio is captured natively; the panel starts and stops it and gets levels (audio:levels). */
+  "audio:start": (opts: { source: string; deviceId: string }) => { warnings: string[] }
+  "audio:stop": () => void
+  "audio:devices": () => { id: string; label: string; isMonitor: boolean }[]
+
 }
 
 /** Main -> renderer push events. */
@@ -119,6 +124,8 @@ export interface EventMap {
   "update:state": UpdateState
   /** The tray asked for the own-key form. */
   "ownkey:open": undefined
+  /** Rust app only: input levels while capturing, 0..1, null for a side not captured. */
+  "audio:levels": { microphone: number | null; system: number | null }
 }
 
 export type InvokeChannel = keyof InvokeMap
@@ -171,7 +178,10 @@ export const INVOKE_CHANNELS: InvokeChannel[] = [
   "ownkey:models",
   "ownkey:save",
   "ownkey:clear",
-  "ownkey:pending"
+  "ownkey:pending",
+  "audio:start",
+  "audio:stop",
+  "audio:devices"
 ]
 
 export const EVENT_CHANNELS: EventChannel[] = [
@@ -187,6 +197,7 @@ export const EVENT_CHANNELS: EventChannel[] = [
   "chat:cleared",
   "suggestions:state",
   "meetings:changed",
+  "audio:levels",
   "cloud:state",
   "plan:state",
   "update:state",
