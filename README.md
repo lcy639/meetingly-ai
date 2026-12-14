@@ -8,7 +8,7 @@
 
 **The answer, while they're still asking.**
 
-Meetingly is a free, open-source AI assistant for job interviews and live meetings on Windows, macOS and Linux. It listens to Zoom, Google Meet, Microsoft Teams or any other call, transcribes it on your own computer and puts the answer on screen the moment a question is asked. Use the free plan (50 answers a day, no card), or bring your own OpenAI, OpenRouter or Ollama key. A free alternative to Cluely, Interview Coder, Final Round AI, LockedIn AI and Parakeet AI.
+Meetingly is a free, open-source AI assistant for job interviews and live meetings on Windows, macOS and Linux. It listens to Zoom, Google Meet, Microsoft Teams or any other call, transcribes it on your own computer and puts the answer on screen the moment a question is asked. Use the free plan (50 answers a week, no card), or bring your own OpenAI, OpenRouter or Ollama key. A free alternative to Cluely, Interview Coder, Final Round AI, LockedIn AI and Parakeet AI.
 
 <p align="center"><!-- languages --><b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ru.md">Русский</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></p>
 
@@ -38,7 +38,7 @@ Meetingly is a free, open-source AI assistant for job interviews and live meetin
 
 - **Real answers, instantly.** When the other side asks something, press *Answer* (or let Pro's auto-answer do it): one bold line you can say, then a few catch points to expand on. No coaching, no "you could mention…".
 - **Suggested questions.** A side column follows the conversation and offers one-click questions: the question you were just asked, terms that came up, the likely next question.
-- **Speech recognition on your computer.** NVIDIA Nemotron transcribes locally in 28 languages as people speak. When a sentence ends, a second model writes it again more accurately: Parakeet Ultra for 20 European languages, Qwen3-ASR for Chinese, Japanese, Korean and Vietnamese. Unlimited also offers optional cloud transcription, which sends audio to Deepgram.
+- **Speech recognition on your computer.** NVIDIA Nemotron transcribes locally in 28 languages as people speak. When a sentence ends, a second model writes it again more accurately: Parakeet Ultra for 20 European languages, Qwen3-ASR for Chinese, Japanese, Korean and Vietnamese. Optional cloud transcription sends audio to Deepgram instead.
 - **You and Them, separated.** Your microphone and the call audio are transcribed apart, so the transcript reads like a chat.
 - **Screen analysis.** One click reads what is on your screen (a coding task, a slide, a question) and answers it.
 - **Screen-share content protection.** Uses OS protection on Windows and macOS. Some capture methods can still include the window; Linux does not offer the same protection.
@@ -58,17 +58,17 @@ Meetingly is a free, open-source AI assistant for job interviews and live meetin
 
 ## Two ways to use it
 
-**Free account.** Click *Sign up free* in the panel: 50 AI answers a day, no card. Instructions (your CV, the job description), settings and meeting reports live in your [web dashboard](https://account.meetinglyai.com) and sync to every computer.
+**Free account.** Click *Sign up free* in the panel: 50 AI answers a week, no card. Instructions (your CV, the job description), settings and meeting reports live in your [web dashboard](https://account.meetinglyai.com) and sync to every computer.
 
-| | Free | Lite | Pro | Unlimited |
-|---|---|---|---|---|
-| Price | $0 | $9.99 / month, 7 days free | $19.99 / month | $39.99 / month |
-| Answers | 50 a day | 150 a day | 300 a day | Unlimited (fair use) |
-| Auto-answer (answers questions as they're asked) | — (press Answer) | Included | Included | Included |
-| Screen analysis | 3 a day | 15 a day | 50 a day | 300 a day |
-| Live suggestions | About 30 minutes a day | About 2 hours a day | About 4 hours a day | About 8 hours a day |
-| Meeting reports | 1 a day | 5 a day | 20 a day | 100 a day |
-| Computers | 1 | 1 | 2 | 3 |
+| | Free | Lite | Pro |
+|---|---|---|---|
+| Price | $0 | $9.99 / month | $19.99 / month |
+| Answers | 50 a week | 150 a day | 300 a day |
+| Auto-answer (answers questions as they're asked) | — (press Answer) | Included | Included |
+| Screen analysis | 3 a day | 15 a day | 50 a day |
+| Live suggestions | About 30 minutes a day | About 2 hours a day | About 4 hours a day |
+| Meeting reports | 1 a day | 5 a day | 20 a day |
+| Computers | 1 | 1 | 2 |
 
 Pay by card, or with SBP or crypto, on the [plan page](https://account.meetinglyai.com/dashboard/plan). Post about Meetingly and get Pro free: see the [creator reward](https://meetinglyai.com/creators/).
 
@@ -87,8 +87,8 @@ Version 1.2.3 requires a secure OS keychain before saving an API key. Existing p
 
 | | **Meetingly** | Cluely | Pluely | Interview Coder | Final Round AI | LockedIn AI | Parakeet AI |
 |---|---|---|---|---|---|---|---|
-| Price | **Free**, Lite $9.99, Pro $19.99, Unlimited $39.99 / month | Free plan, Pro $19.99 / month | Free with your own keys, Pro from $15 / month, $120 lifetime | $299 / month or $799 lifetime | Pro from $25 / month | $54.99 / month, or $39.99 / month billed every 3 months | €129.90 / month, or credits |
-| Free AI answers without your own key | **50 a day, every day** | "Limited AI responses" | — | None: AI needs a subscription | None: live sessions need Pro | — | One 10-minute session |
+| Price | **Free**, Lite $9.99, Pro $19.99 / month | Free plan, Pro $19.99 / month | Free with your own keys, Pro from $15 / month, $120 lifetime | $299 / month or $799 lifetime | Pro from $25 / month | $54.99 / month, or $39.99 / month billed every 3 months | €129.90 / month, or credits |
+| Free AI answers without your own key | **50 a week** | "Limited AI responses" | — | None: AI needs a subscription | None: live sessions need Pro | — | One 10-minute session |
 | Hidden from screen sharing | **Every plan; OS and capture-method limitations apply** | Only Pro + Undetectability, $149.99 / month | Every plan | Every plan | Pro | — | Paid plans |
 | Linux | **AppImage and .deb** | — | .deb | — | — | — | In Chrome only |
 | Open source | **Apache-2.0** | — | GPL-3.0 | — | — | — | — |
@@ -106,7 +106,7 @@ Version 1.2.3 requires a secure OS keychain before saving an API key. Existing p
 ```mermaid
 flowchart LR
   A["Microphone + call audio"] -->|"Local transcription (default)"| B["On-device speech model"]
-  A -->|"Cloud transcription selected (Unlimited)"| H["Meetingly relay → Deepgram"]
+  A -->|"Cloud transcription selected"| H["Meetingly relay → Deepgram"]
   B --> C["Live transcript"]
   H --> C
   C -->|"Hosted answers"| F["Meetingly relay + AI provider"]
@@ -116,7 +116,7 @@ flowchart LR
   C -.->|"When account is connected"| S["Account sync"]
 ```
 
-Audio is processed on your computer when local transcription is selected. Choosing cloud transcription on Unlimited sends audio through the relay to Deepgram. AI answers use the relevant transcript text, questions and requested screenshots: through the hosted relay/provider, or directly through your own endpoint. Connected-account synchronization is a separate data path.
+Audio is processed on your computer when local transcription is selected. Choosing cloud transcription sends audio through the relay to Deepgram. AI answers use the relevant transcript text, questions and requested screenshots: through the hosted relay/provider, or directly through your own endpoint. Connected-account synchronization is a separate data path.
 
 ## Install notes
 
@@ -128,32 +128,37 @@ The installers aren't code-signed yet, so the first launch asks once:
 
 ## Development
 
+Since 1.3.5 the desktop app is written in Rust ([Tauri 2](https://tauri.app)): audio capture, on-device speech recognition, AI requests, account sync, windows and updates. The interface is the same React code drawn in the system's web view.
+
 ```bash
 cd app
 npm install
-npm run fetch:asr   # speech engine for your platform
-npm run dev
+npm run fetch:asr                               # speech engine for your platform
+npx vite build --config vite.tauri.config.mts   # the interface
+cd src-tauri
+cargo run                                       # the app
 ```
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | Run with hot reload |
-| `npm test` | Unit tests |
-| `npm run typecheck` | Type-check main and renderer |
-| `npm run smoke` | Open every window headless and fail on renderer errors (`node scripts/smoke.mjs ownkey` tests the own-key flow) |
-| `npm run dist:win` | Build the Windows installer (macOS and Linux build in GitHub Actions) |
+| `cargo test --lib` (in `app/src-tauri`) | Rust unit tests, including the auto-answer tests |
+| `IGPT_SMOKE=1 MEETINGLY_USER_DATA=<temp folder> cargo run` | Start the app on a throwaway profile, check windows, transcription, AI and screenshots, quit |
+| `npx @tauri-apps/cli build` | Build the installer for this computer (all platforms build in GitHub Actions) |
+| `npm test` | Interface and shared code tests |
 
 ```
-app/      desktop app: Electron 44, React 19, Vite 8, TypeScript, Tailwind
-relay/    the small Node service behind the Free, Pro and Unlimited plans (holds the API keys, picks the model per task)
-docs/     images for this page
+app/src-tauri/  desktop app: Rust, Tauri 2, transcribe.cpp for on-device speech
+app/src/        its interface: React 19, Vite 8, TypeScript, Tailwind
+app/electron/   the previous Electron app (Linux 1.3.4, and the 1.3.5 update that moves Windows installs to Rust)
+relay/          the small Node service behind the hosted plans (holds the API keys, picks the model per task)
+docs/           images for this page
 ```
 
 ## FAQ
 
 ### Is Meetingly free?
 
-Yes. The free plan gives 50 AI answers a day with no card, on one computer. With your own API key there is no Meetingly limit at all. The code is open source under Apache-2.0.
+Yes. The free plan gives 50 AI answers a week with no card, on one computer. With your own API key there is no Meetingly limit at all. The code is open source under Apache-2.0.
 
 ### Is Meetingly a Cluely alternative?
 
@@ -161,7 +166,7 @@ Yes. It does the same job (live answers in an overlay during a call), and it is 
 
 ### Does it work with Zoom, Google Meet and Microsoft Teams?
 
-Yes, and with any other call app. Meetingly captures your computer's audio (loopback on Windows, an audio tap on macOS 13 and later, PulseAudio monitor devices on Linux), so nothing joins the meeting and the other side sees no bot.
+Yes, and with any other call app. Meetingly captures your computer's audio (loopback on Windows, an audio tap on macOS 14.6 and later, PulseAudio monitor devices on Linux), so nothing joins the meeting and the other side sees no bot.
 
 ### Is it hidden from screen sharing? Is it undetectable?
 
